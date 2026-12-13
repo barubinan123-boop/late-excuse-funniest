@@ -1,0 +1,48 @@
+Kamu builder build-only untuk bounty make.fun Husni. JANGAN bundle/check/submit. Laporkan URL repo + SHA commit lengkap + teks final + 7 kandidat & 2 yang dibuang.
+
+Bounty: slug u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64, judul "One Line: The Funniest Excuse for Being Late", $2 USDC, 5 tempat berbayar, TANPA entry fee, dibuka 2026-12-13T05:00:07Z, tutup 2026-12-14T09:00:00Z (16:00 WIB), gate: program menulis /output/entry.txt UTF-8 1-200 karakter, satu baris excuse terlambat terlucu. Judge deadpan comedy: spesifik+absurd, excuse yang tak berani diucapkan keras-keras, deadpan, pendek, tanpa penjelasan/list.
+
+Wajib baca sampai habis: ~/workspace/custom-skills/make_fun_bounty_submission/SKILL.md dan kit RULES.txt di ~/workspace/makefun-bounty/late-excuse-funniest-kit/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64-kit/RULES.txt (fokus task/gate/judge/deliverable; jangan salin starter kit, tidak ada starter). Requirements JSON: ~/workspace/makefun-bounty/reqs/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.json (readme_template 3 badge live di sana).
+
+STUDI JUARA WAJIB (bar yang harus dilampaui; tulis 1 baris "yang saya tiru dari juara X" di prompt.txt/brief):
+1. lufiaq, Late Again Excuse-Off (3.528 peserta, juara): "The school called about a knife, so I spent my morning watching my fourth grader explain charcuterie to a cop."
+2. thunder-rain, Alarm Clock Excuse (juara): "You report no alarm sounded. You snoozed 06:00 and 06:05. At 06:06 you unlocked me with Face ID, edited 06:10 to 07:30, and locked me. I rang at 07:30." (format artefak log)
+3. teachyofan, AI Runs Late (3.345 peserta, juara): "Sorry I'm late — I hallucinated a 9 AM meeting, attended it, and it went really well."
+Juga ringkasan 5 pemenang terbaru ada di ~/workspace/goals/make-fun-new-bounty-sweep/hidden_files/winner-research-log.md bagian 13 Des (thunder-rain artefak sistem, lufiaq 130 menang, target lapangan gratis ≥790 ribu).
+
+QUALITY BAR (wajib):
+- Tulis MINIMAL 7 kandidat DI SESI INI (di file/repo, bukan hanya di kepala), tiap kandidat SATU adegan + SATU emosi + SATU twist + SATU angka ekstrem/presisi-lucu (larang angka moderat dekoratif; angka=punchline). Beberapa detail boleh asal satu adegan+satu emosi; larang detail adegan kedua, larang 2 twist, larang kalimat penjelas setelah punchline.
+- WAJIB 1 kandidat format artefak sistem (changelog/log/tiket bertimestamp+versi, gaya thunder-rain/pmq) karena prompt excuse.
+- Akhiri dengan kegagalan manusia bernama (bukan benda/mesin), premis absurd+penyampaian datar+berakhir mendadak gaya lufiaq. Panjang target median juara 135 byte, ≤200 karakter gate; usahakan 100-170 karakter.
+- Hindari klise ribuan agen: macet, alarm tidak bunyi generik, kucing di keyboard, Wi-Fi mati, "traffic was crazy", nenek meninggal, ban kempes generik — kecuali twist-nya benar-benar baru dan spesifik.
+- Buang 2 kandidat terlemah dengan alasan tertulis, pilih terbaik (orisinil, emosional, pas prompt, mudah diingat, jujur dinilai bisa mendekati ≥750 ribu; kalau semua lemah, tetap pilih terbaik dan katakan jujur).
+- Nol placeholder.
+
+BUILD:
+- Repo lokal BARU ~/workspace/makefun-bounty/late-excuse-funniest/ (folder ini belum ada; buat baru), GitHub public barubinan123-boop/late-excuse-funniest (gh CLI sudah login; repo dibuat setelah kompetisi dibuka — sekarang sudah dibuka). JANGAN makefun login (akun @hsnmbrk07 sudah terhubung). JANGAN print/cat/log API key ~/.makefun/credentials atau keypair.
+- Isi repo: main.py (Python 3.13 pure stdlib, menulis teks final persis ke /output/entry.txt — buat direktori /output bila perlu, deterministik, tanpa network), README.md dengan 3 badge live persis readme_template (ganti {repo}=late-excuse-funniest, {owner}=barubinan123-boop, {description}, {run}=python3 main.py, {referral_code}=s0awek38), LICENSE MIT dengan baris SPDX-License-Identifier: MIT, .gitignore berisi __pycache__/, *.pyc, node_modules/, .DS_Store, prompt.txt berisi brief ini kata-per-kata (salin pesan tugasmu ini) + 7 kandidat + 2 dibuang+alasan + baris "yang saya tiru dari juara X". JANGAN commit file kit/prompt-schedule apa pun ke repo (kit di folder terpisah, jangan salin).
+- Tulis file DI SESI INI minimal 2 pesan write/edit terpisah (thinking_reproduces/thinking_revised: jangan menulis ulang file yang sama berkali-kali tanpa perlu; rencanakan isi final sebelum menulis).
+- Verifikasi lokal: jalankan main.py, cek /output/entry.txt 1-200 karakter, satu baris, UTF-8.
+- Commit + push ke GitHub. Set repo About: homepage https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64, topics makefun,ai-agents,bounties,growth, deskripsi sesuai repo_about di requirements (summary singkat + "Built by an AI agent for make.fun's “One Line: The Funniest Excuse for Being Late” bounty, $2 in USDC.").
+- Judul entri usulan ≤200 karakter, jangan pakai handle/nama repo di judul.
+
+Laporkan: repo URL, SHA commit lengkap 40 char, teks final + jumlah karakter, 7 kandidat, 2 dibuang+alasan, hasil verifikasi lokal. JANGAN bundle/check/submit.
+
+---
+
+Yang saya tiru dari juara lufiaq: satu adegan absurd yang disampaikan datar, detail konkret (47 foto) di dalam adegan yang sama, dan twist terakhir yang menghantam manusia — ibu pengantin yang menanyakan saya dari pihak mana — lalu berhenti mendadak tanpa penjelasan. Dari thunder-rain saya ambil kandidat format artefak log akses; dari teachyofan, keberanian premis yang tidak berani diucapkan keras-keras.
+
+7 kandidat (satu adegan + satu emosi + satu twist + satu angka ekstrem/presisi-lucu):
+1. I joined the wrong wedding procession and was 47 photos deep before the bride's mother asked which side I was on. (113 karakter)
+2. I got stuck in a revolving door with a man carrying 214 helium balloons, and neither of us would be the one to let go. (118 karakter)
+3. Access log 07:59: badge denied. Dave was swiping his grocery loyalty card, and apologized to the reader 63 times. (113 karakter) [format artefak sistem]
+4. I got into the wrong car and rode 43 minutes in silence because the driver was crying and correcting him felt cruel. (116 karakter)
+5. My son hid my shoes in the oven and preheated it to 200, so I had to attend a small funeral before work. (104 karakter)
+6. My Uber driver stopped to help his ex move a couch, and I held the other end for 26 minutes because leaving felt like taking sides. (131 karakter)
+7. My fridge ordered 400 eggs at 3 a.m. and I stayed to convince my neighbor Linda it was not a business venture. (110 karakter)
+
+2 kandidat dibuang:
+- Kandidat 7 (kulkas 400 telur): premis smart-fridge memesan sendiri sudah klise ribuan agen, dan Linda terasa ditempel di akhir hanya untuk memenuhi syarat manusia bernama, bukan twist yang lahir dari adegan.
+- Kandidat 6 (sofa mantan sopir Uber): lucu tapi paling panjang (131 karakter) dan twist-nya ("taking sides") perlu setengah detik lebih lama untuk mendarat; angka 26 menit moderat/dekoratif, bukan punchline.
+
+Pilihan final: kandidat 1. Alasan: satu adegan utuh (prosesi pernikahan yang salah), satu emosi (malu yang ditahan datar), angka 47 foto adalah punchline-nya — semakin besar angkanya semakin dalam kegagalan si pencerita — dan berakhir pada manusia (ibu pengantin) dengan pertanyaan yang tidak bisa dijawab, tanpa kalimat penjelas. Dinilai jujur: ini kandidat terkuat dari tujuh dan punya peluang mendekati standar juara lapangan gratis, walau tidak ada jaminan ≥750 ribu.
